@@ -5,11 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/위키버전.md" beforeDir="false" afterPath="$PROJECT_DIR$/위키버전.md" afterDir="false" />
+    </list>
+    <list id="5bdef775-20e1-42f6-90a0-3c7a587b765f" name="Changes by Jeongran" comment="">
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
-    <list id="5bdef775-20e1-42f6-90a0-3c7a587b765f" name="Changes by Jeongran" comment="" />
-    <list id="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" name="Changes by kdmin0211" comment="" />
-    <list id="5a4d6119-0f2f-467f-b7ac-e8234939dc75" name="Changes by 한범석" comment="" />
+    <list id="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" name="Changes by kdmin0211" comment="">
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/컨벤션.md" beforeDir="false" afterPath="$PROJECT_DIR$/컨벤션.md" afterDir="false" />
+    </list>
+    <list id="5a4d6119-0f2f-467f-b7ac-e8234939dc75" name="Changes by 한범석" comment="">
+      <change beforePath="$PROJECT_DIR$/문화.md" beforeDir="false" afterPath="$PROJECT_DIR$/문화.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,6 +26,15 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="LineStatusTrackerManager">
+    <file path="$PROJECT_DIR$/_Sidebar.md">
+      <ranges>
+        <range start1="2" end1="2" start2="2" end2="3" changelist="5bdef775-20e1-42f6-90a0-3c7a587b765f" />
+        <range start1="6" end1="6" start2="7" end2="9" changelist="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" />
+        <range start1="19" end1="19" start2="22" end2="24" changelist="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" />
+      </ranges>
+    </file>
   </component>
   <component name="ProjectId" id="1zzxn3mF5jXOUTR2gFvCuMgIKcv" />
   <component name="ProjectViewState">
@@ -57,7 +75,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1635164880405</updated>
-      <workItem from="1635164882936" duration="2176000" />
+      <workItem from="1635164882936" duration="3280000" />
     </task>
     <servers />
   </component>
