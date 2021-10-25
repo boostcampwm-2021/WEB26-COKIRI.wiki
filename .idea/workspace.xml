@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/데모/데모.md" beforeDir="false" afterPath="$PROJECT_DIR$/데모.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/스크럼/스크럼.md" beforeDir="false" afterPath="$PROJECT_DIR$/스크럼.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/스프린트/스프린트.md" beforeDir="false" afterPath="$PROJECT_DIR$/스프린트.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/피어세션/피어세션.md" beforeDir="false" afterPath="$PROJECT_DIR$/피어세션.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/회고록/회고록.md" beforeDir="false" afterPath="$PROJECT_DIR$/회고록.md" afterDir="false" />
-    </list>
+    <list default="true" id="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" name="Changes" comment="" />
     <list id="5bdef775-20e1-42f6-90a0-3c7a587b765f" name="Changes by Jeongran" comment="" />
     <list id="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" name="Changes by kdmin0211" comment="" />
     <list id="5a4d6119-0f2f-467f-b7ac-e8234939dc75" name="Changes by 한범석" comment="" />
@@ -62,7 +55,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1635164880405</updated>
-      <workItem from="1635164882936" duration="1848000" />
+      <workItem from="1635164882936" duration="2073000" />
     </task>
     <servers />
   </component>
