@@ -1,10 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AutoImportSettings">
-    <option name="autoReloadType" value="SELECTIVE" />
-  </component>
   <component name="ChangeListManager">
-    <list default="true" id="8a802972-cf1c-4527-9859-aec127a06914" name="Changes" comment="" />
+    <list default="true" id="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/데모/1주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/데모/2주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/데모/3주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/데모/4주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/데모/5주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/데모/6주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/1주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/2주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/3주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/4주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/5주차.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/회고록/6주차.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+    </list>
+    <list id="5bdef775-20e1-42f6-90a0-3c7a587b765f" name="Changes by Jeongran" comment="" />
+    <list id="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" name="Changes by kdmin0211" comment="">
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+    </list>
+    <list id="5a4d6119-0f2f-467f-b7ac-e8234939dc75" name="Changes by 한범석" comment="">
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,32 +32,54 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectId" id="1zzsq7cNeeaqqx6y2BKMOTs7c7P" />
+  <component name="LineStatusTrackerManager">
+    <file path="$PROJECT_DIR$/_Sidebar.md">
+      <ranges>
+        <range start1="0" end1="1" start2="0" end2="2" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+        <range start1="3" end1="5" start2="4" end2="6" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+        <range start1="8" end1="10" start2="9" end2="12" changelist="5a4d6119-0f2f-467f-b7ac-e8234939dc75" />
+        <range start1="13" end1="19" start2="15" end2="22" changelist="5a4d6119-0f2f-467f-b7ac-e8234939dc75" />
+        <range start1="22" end1="23" start2="25" end2="32" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+        <range start1="26" end1="27" start2="35" end2="42" changelist="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" />
+        <range start1="30" end1="31" start2="45" end2="52" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+        <range start1="33" end1="33" start2="54" end2="62" changelist="69ef786f-e02d-4f31-b4c5-64e9baf1c82f" />
+        <range start1="34" end1="35" start2="63" end2="64" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+        <range start1="36" end1="37" start2="65" end2="65" changelist="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" />
+      </ranges>
+    </file>
+  </component>
+  <component name="ProjectId" id="1zzxn3mF5jXOUTR2gFvCuMgIKcv" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
+    <option name="sortByType" value="true" />
   </component>
   <component name="PropertiesComponent">
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="node.js.detected.package.eslint" value="true" />
-    <property name="node.js.detected.package.tslint" value="true" />
-    <property name="node.js.selected.package.eslint" value="(autodetect)" />
-    <property name="node.js.selected.package.tslint" value="(autodetect)" />
-    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/회고록" />
+    <property name="settings.editor.selected.configurable" value="Errors" />
     <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/회고록" />
+      <recent name="$PROJECT_DIR$/피어세션" />
+      <recent name="$PROJECT_DIR$/스프린트" />
+      <recent name="$PROJECT_DIR$/스크럼" />
+      <recent name="$PROJECT_DIR$/개발" />
+    </key>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="8a802972-cf1c-4527-9859-aec127a06914" name="Changes" comment="" />
-      <created>1635162438793</created>
+      <changelist id="277b8d41-ff24-4ca4-9c1c-c1671ee291c5" name="Changes" comment="" />
+      <created>1635164880405</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1635162438793</updated>
-      <workItem from="1635162440152" duration="1791000" />
+      <updated>1635164880405</updated>
+      <workItem from="1635164882936" duration="725000" />
     </task>
     <servers />
   </component>
