@@ -19,8 +19,6 @@
 <details>
   <summary>데모</summary>
 
-  * [디자인](./디자인)
-  * [컨벤션](./컨벤션)
 
 </details>
 
@@ -35,24 +33,18 @@
 <details>
   <summary>스프린트</summary>
 
-  * [디자인](./디자인)
-  * [컨벤션](./컨벤션)
 
 </details>
 
 <details>
   <summary>피어세션</summary>
 
-  * [디자인](./디자인)
-  * [컨벤션](./컨벤션)
 
 </details>
 
 <details>
   <summary>회고록</summary>
 
-  * [디자인](./디자인)
-  * [컨벤션](./컨벤션)
 
 </details>
 
