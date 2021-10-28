@@ -9,7 +9,7 @@
 
 
 <details>
-  <summary> 개발 </summary>
+  <summary>개발</summary>
 
   * [디자인](./디자인)
   * [컨벤션](./컨벤션)
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-  <summary> 데모 </summary>
+  <summary>데모</summary>
 
   * [디자인](./디자인)
   * [컨벤션](./컨벤션)
@@ -25,9 +25,9 @@
 </details>
 
 <details>
-  <summary> 스크럼 </summary>
+  <summary>스크럼</summary>
 
-  * [디자인](./디자인)
+  * [디자인](./스크럼/Week1)
   * [컨벤션](./컨벤션)
 
 </details>
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-  <summary> 피어세션 </summary>
+  <summary>피어세션</summary>
 
   * [디자인](./디자인)
   * [컨벤션](./컨벤션)
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-  <summary> 회고록 </summary>
+  <summary>회고록</summary>
 
   * [디자인](./디자인)
   * [컨벤션](./컨벤션)
