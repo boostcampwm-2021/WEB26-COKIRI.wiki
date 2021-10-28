@@ -25,7 +25,7 @@
 <details>
   <summary>스크럼</summary>
 
-  * [디자인](./스크럼/Week1)
+  * [디자인](./스크럼/scrum-week1)
   * [컨벤션](./컨벤션)
 
 </details>
