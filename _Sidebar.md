@@ -43,7 +43,6 @@
 <details>
   <summary>스프린트</summary>
     
-  * [Week1](./sprint-week1)
   * [Week2](./sprint-week2)
   * [Week3](./sprint-week3)
   * [Week4](./sprint-week4)
