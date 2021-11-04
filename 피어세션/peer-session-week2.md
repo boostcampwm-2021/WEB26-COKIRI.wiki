@@ -54,7 +54,7 @@
     - PM2
 
 
-### Self Hosted Runner
+### Github Action Self Hosted Runner
 #### [Github Document](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 
 > Note: If you use an IP address allow list for your GitHub organization or enterprise account, you cannot use GitHub-hosted runners and must instead use self-hosted runners. For more information, see "About self-hosted runners."
