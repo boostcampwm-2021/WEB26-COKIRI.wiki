@@ -34,6 +34,8 @@
 - Multi-Key index를 통한 태그 자동 완성
     - 초성 / 초성+중성+종성의 태그 기반 검색 효율 향상
         - 하나의 Query 에서 두개 이상의 Index 를 적용하는 방식 $or 사용
+![image](https://user-images.githubusercontent.com/57481424/141349968-b2e17b58-15a2-4736-89ed-b436c3afd8b8.png)
+
 
         > ### [$or Clauses and Indexes](https://docs.mongodb.com/manual/reference/operator/query/or/)
         > When evaluating the clauses in the $or expression, MongoDB either performs a collection scan or, if all the clauses are supported by indexes, MongoDB performs index scans. That is, for MongoDB to use indexes to evaluate an $or expression, all the clauses in the $or expression must be supported by indexes. Otherwise, MongoDB will perform a collection scan.
