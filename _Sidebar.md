@@ -17,6 +17,13 @@
 </details>
 
 <details>
+  <summary>학습 정리</summary>
+
+  * [2021-11-12](./학습정리/2021-11-12)
+
+</details>
+
+<details>
   <summary>데모</summary>
 
   * [Week1](./demo-week1)
