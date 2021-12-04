@@ -1,3 +1,35 @@
 # 스프린트
+
 ## Week2
-[스프린트 회의 결과](https://docs.google.com/spreadsheets/d/14WwTBta7pvPAq2TPi0Rga9ThRRph-Lt7dCHPDHVWlRo/edit?usp=sharing)
+
+- [ ] ~~스키마 설계~~
+- [ ] ~~API 명세서~~
+- [ ] 프론트 프로젝트 설정
+  - [ ] NEXT 기본 설정
+  - [ ] ~~파일 폴더 구조~~
+- [ ] 백엔드 프로젝트 설정
+  - [ ] ~~파일 폴더 구조~~
+- [ ] 서버 인스턴스 설정
+- [ ] ~~CI/CD 설정~~
+
+### 화
+
+- [ ] 도메인 연결
+- [ ] 파일 폴더 구조
+- [ ] CI/CD 설정
+- [ ] 스키마 설계
+- [ ] API 명세서
+
+### 수
+
+- [ ] prettier 설정 및 eslint 설정
+- [ ] 백로그 상세 내용
+
+### 목
+
+- [ ] express loader 설정
+
+### 금
+
+- [ ] Next.js 설정
+- [ ] 백엔드 models 구현
